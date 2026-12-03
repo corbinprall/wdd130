@@ -1,0 +1,131 @@
+* {
+    font-family: "Comic Sans MS";
+}
+
+header {
+    background-color: black;
+    color: white;
+    font-size: 1.5em;
+
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+}
+
+header div {
+    grid-column: 1/2;
+    margin-left: 10px;
+}
+
+header nav {
+    grid-column: 2/5;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header a {
+    grid-column: 5/6;
+    align-self: center;
+}
+
+nav a {
+    font-size: 1.2em;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #1F51FF;
+    padding: 1em 0px;
+}
+
+#logo-img {
+    width: 125px;
+    
+}
+
+footer {
+    background-color: black;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+
+    padding: 5px 0px;
+}
+
+footer nav {
+    grid-column: 1/3;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer div {
+    display: flex;
+    justify-content: space-around;
+}
+
+
+main {
+    text-align: center;
+    margin:  25px 15%;
+    font-size: 2em;
+}
+
+.site-button {
+    display: flex;
+    justify-content: space-around;
+}
+
+.site-button button {
+    font-size: 1.5em;
+}
+
+.WeaponsCard {
+    border-top: solid 5px #1F51FF;
+    border-bottom: solid 5px #1F51FF;
+    padding-top: 5%;
+    display: grid;
+    grid-template-columns: 66% 34%;
+    padding-bottom: 3%;
+}
+
+.WeaponsCard p {
+    grid-column: 1/2;
+    align-self: center;
+}
+
+.DefenseCard {
+    border-top: solid 5px #1F51FF;
+    border-bottom: solid 5px #1F51FF;
+    padding-top: 5%;
+    display: grid;
+    grid-template-columns: 34% 66%;
+    padding-bottom: 3%;
+}
+
+.DefenseCard p {
+    grid-column: 2/3;
+}
+
+.DefenseCard img {
+    align-self: center;
+}
+
+#abilities_grid {
+    display: grid;
+    grid-template-columns: 50% 50%;
+    grid-column-gap: 5%;
+}
+
+.AbilitiesCard {
+    align-self: center;
+}
+
+.animal {
+    box-sizing: border-box;
+    border: solid 8px #BC13FE;
+    border-radius: 10px;
+    object-fit: cover;
+
+    width: 500px;
+}
