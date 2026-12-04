@@ -86,6 +86,7 @@ main {
     padding-top: 5%;
     display: grid;
     grid-template-columns: 66% 34%;
+    grid-gap: 4px;
     padding-bottom: 3%;
 
     font-size: 1em;
@@ -102,6 +103,7 @@ main {
     padding-top: 5%;
     display: grid;
     grid-template-columns: 34% 66%;
+    grid-gap: 4px;
     padding-bottom: 3%;
 }
 
@@ -129,10 +131,5 @@ main {
     border-radius: 10px;
     object-fit: cover;
 
-<<<<<<< HEAD
     width: 100%;
 }
-=======
-    width: 75%;
-}
->>>>>>> 88bb533a9d5ed04e956a669b1858e2a616cf5047
