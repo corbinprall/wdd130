@@ -76,8 +76,13 @@ main {
     justify-content: space-around;
 }
 
-.site-button button {
+.button {
+    border: solid 2px black; 
+    color: black;
+    padding: 5px 10px;
+    background-color: gainsboro;
     font-size: 1.5em;
+    text-decoration: none;
 }
 
 .WeaponsCard {
